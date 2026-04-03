@@ -8,10 +8,9 @@ Le code OTA a du etre ajouté car:
 
 - Le fichier HTML daus le dossier src de GitHub 
 
-🔍 Cherche si ESP32 est en ligne
-📡 Quand il répond → envoyer stayOn=true afin de 
-stopper le DeepSleep
-⏳ Attendre 10 secondes
-
-🚀 Lancer la mise à jour OTA
+1. 🔍 Cherche si ESP32 est en ligne
+1. 📡 Quand il répond → envoyer stayOn=true afin de 
+1. stopper le DeepSleep
+1. ⏳ Attendre 10 secondes
+1. 🚀 Lancer la mise à jour OTA
  
