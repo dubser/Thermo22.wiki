@@ -5,10 +5,13 @@ Le code OTA a du etre ajouté car:
 - Je suis donc passé a des essais avec un ESP32-wroom32 nu et la programmation avec un adapteur a été très facile cependant....
 - Le montage du ESP32-wroom32 nu rendra la ré insertion impossible sur le socket de programmation et mon passé m'indique qu'il sera certainement nécessaire de retoucher le code , aussi:
 - Le code OTA a du etre ajouté avec toutes les entraves qu'impose le fonctionnement en DeepSleep de cxette application. Le code et la procédure pour le OTA se sont inspirés de la méthode Visual Studio C VSC , avec frame Arduino donnée ici :  Installatio de ElegantOTA :https://docs.elegantota.pro/getting-started/installation. La version v20260403 du code est fonctionnelle avec cette configuration.
+
 - Le fichier HTML daus le dossier src de GitHub 
+
 🔍 Cherche si ESP32 est en ligne
 📡 Quand il répond → envoyer stayOn=true afin de 
 stopper le DeepSleep
 ⏳ Attendre 10 secondes
+
 🚀 Lancer la mise à jour OTA
  
