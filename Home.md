@@ -12,4 +12,8 @@ Le code OTA a du etre ajouté car:
 1. 📡 Quand il répond → envoyer stayOn=true afin de stopper le DeepSleep
 1. ⏳ Attendre 10 secondes
 1. 🚀 Lancer la mise à jour OTA
+
+- Il est alors possibe de pointer firmware.bin qui est dans:  /home/grelot/program/Thermo22/.pio/build/  eesp32dev/firmware.bin  
+
+Et la dernière version compilée dera 
  
