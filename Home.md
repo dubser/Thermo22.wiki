@@ -15,5 +15,5 @@ Le code OTA a du etre ajouté car:
 
 - Il est alors possibe de pointer firmware.bin qui est dans:  /home/grelot/program/Thermo22/.pio/build/  eesp32dev/firmware.bin  
 
-Et la dernière version compilée dera 
+Et la dernière version compilée sera téléchargée OTA Over The Air et démarrée dans le ESP32.
  
